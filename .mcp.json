@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "rabbit-guide": { "type": "http", "url": "https://rabbit.guide/mcp" }
+  }
+}

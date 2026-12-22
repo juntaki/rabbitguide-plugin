@@ -1,0 +1,15 @@
+{
+  "name": "rabbit-guide",
+  "displayName": "Rabbit Guide",
+  "version": "0.1.0",
+  "description": "Write, translate and publish museum audio guides with Rabbit Guide through its remote MCP server.",
+  "author": { "name": "Jumpei Takiyasu", "url": "https://rabbit.guide" },
+  "homepage": "https://rabbit.guide",
+  "keywords": ["audio guide", "museum", "exhibit", "translation", "mcp"],
+  "license": "MIT",
+  "repository": "https://github.com/juntaki/rabbitguide-plugin",
+  "documentationUrl": "https://rabbit.guide",
+  "supportUrl": "https://rabbit.guide/contact",
+  "privacyPolicyUrl": "https://rabbit.guide/legal/privacy",
+  "termsOfServiceUrl": "https://rabbit.guide/legal/terms"
+}
