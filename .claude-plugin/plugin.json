@@ -5,6 +5,7 @@
   "description": "Write, translate and publish museum audio guides with Rabbit Guide through its remote MCP server.",
   "author": { "name": "Jumpei Takiyasu", "url": "https://rabbit.guide" },
   "homepage": "https://rabbit.guide",
+  "icon": "./.claude-plugin/icon.png",
   "keywords": ["audio guide", "museum", "exhibit", "translation", "mcp"],
   "license": "MIT",
   "repository": "https://github.com/juntaki/rabbitguide-plugin",
